@@ -1,0 +1,9 @@
+/* Resmin görünümünü düzenleyen stil */
+.ozel-resim {
+    width: 300px;         /* Genişlik */
+    height: auto;         /* Oranı korumak için yükseklik otomatik */
+    border-radius: 15px;  /* Köşeleri yuvarlar */
+    border: 2px solid #333; /* Kenarlık ekler */
+    display: block;       /* Ortalamak için blok yapar */
+    margin: 20px auto;    /* Sayfada yatay olarak ortalar */
+}
